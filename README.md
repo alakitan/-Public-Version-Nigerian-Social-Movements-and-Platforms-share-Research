@@ -25,9 +25,11 @@ Facebook and Twitter usage percentages are recorded separately for each movement
 
 Tools and Technologies used include; Python; Google Colab; Pandas; NumPy; Matplotlib; Seaborn; and GitHub Methodology
 
-The analysis calculates average platform usage during the three months preceding each protest and compares this with usage during the protest month.
+Analysis
 
-The analysis calculates both percentage-point changes and relative percentage increases.
+The first analysis calculates average platform usage during the three months preceding each protest and compares this with usage during the protest month.
+
+The second analysis calculates both percentage-point changes and relative percentage increases.
 
 Visualisations are used to examine changes in platform usage before, during and after each movement, as well as to compare patterns across the three protests.
 
